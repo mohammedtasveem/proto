@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div id="backgroundBubbles"></div>
+    <div class="container fade-in">
+        <div class="card">
+            <i class="fas fa-chart-bar icon"></i>
+            <h1>Your Personalized Results</h1>
+            <p id="stressLevel"></p>
+            <div id="stressGraph">
+                <canvas id="stressChart" width="400" height="200" aria-label="Bar chart showing stress score"></canvas>
+            </div>
+            <div id="resources">
+                <h2><i class="fas fa-leaf"></i> Tailored Resources</h2>
+                <div id="breathing"></div>
+                <div id="walking"></div>
+                <div id="quotes"><i class="fas fa-quote-left icon-small"></i> <span id="quoteText"></span></div>
+                <div id="music">
+                    <i class="fas fa-music icon-small"></i>
+                    <iframe id="musicPlayer" width="300" height="200" src="https://www.youtube.com/embed/1ZYbU82GVz4?autoplay=1&mute=1&loop=1&playlist=1ZYbU82GVz4" frameborder="0" allowfullscreen></iframe>
+                    <br>
+                    <button id="toggleMusic" class="btn-secondary"><i class="fas fa-volume-up"></i> Unmute Music</button>
+                </div>
+            </div>
+            <div id="calmingAnimation">
+                <h2><i class="fas fa-wind"></i> Guided Breathing</h2>
+                <p id="breathingInstructions">Follow the circle to breathe calmly.</p>
+                <div id="breathingCircle"></div>
+                <div id="particles"></div>
+            </div>
+            <button onclick="location.href='index.html'" class="btn-primary"><i class="fas fa-redo"></i> Start Over</button>
+        </div>
+        <footer>Remember, you're not alone. Take care of your mind. 🌿</footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
